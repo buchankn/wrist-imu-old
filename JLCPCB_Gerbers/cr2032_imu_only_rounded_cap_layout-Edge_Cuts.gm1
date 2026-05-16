@@ -1,0 +1,28 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,9.0.6*
+G04 #@! TF.CreationDate,2025-12-05T22:36:03-08:00*
+G04 #@! TF.ProjectId,cr2032_imu_only_rounded_cap_layout,63723230-3332-45f6-996d-755f6f6e6c79,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Profile,NP*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.6) date 2025-12-05 22:36:03*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 #@! TA.AperFunction,Profile*
+%ADD10C,0.200000*%
+G04 #@! TD*
+G04 APERTURE END LIST*
+D10*
+X115320000Y-103680000D02*
+G75*
+G02*
+X84820000Y-103680000I-15250000J0D01*
+G01*
+X84820000Y-103680000D02*
+G75*
+G02*
+X115320000Y-103680000I15250000J0D01*
+G01*
+M02*

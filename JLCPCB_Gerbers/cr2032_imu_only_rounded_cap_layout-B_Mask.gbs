@@ -1,0 +1,47 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,9.0.6*
+G04 #@! TF.CreationDate,2025-12-05T22:36:03-08:00*
+G04 #@! TF.ProjectId,cr2032_imu_only_rounded_cap_layout,63723230-3332-45f6-996d-755f6f6e6c79,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Soldermask,Bot*
+G04 #@! TF.FilePolarity,Negative*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.6) date 2025-12-05 22:36:03*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%ADD10C,0.990600*%
+%ADD11RoundRect,0.264530X2.041089X0.951775X-0.951775X2.041089X-2.041089X-0.951775X0.951775X-2.041089X0*%
+%ADD12RoundRect,0.264326X2.141797X1.154778X-0.898435X2.261332X-2.141797X-1.154778X0.898435X-2.261332X0*%
+G04 APERTURE END LIST*
+D10*
+X111277974Y-98155998D03*
+X113970164Y-102582144D03*
+X112060708Y-103277129D03*
+X90965164Y-94934810D03*
+X88883654Y-99678856D03*
+X87219137Y-98513349D03*
+D11*
+X112154924Y-108424031D03*
+D12*
+X100000000Y-104000000D03*
+M02*
